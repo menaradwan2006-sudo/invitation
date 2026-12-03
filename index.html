@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دعوة خطوبة أسماء وخالد</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- صورة العروسين خلفية ثابتة -->
+<div class="bg"></div>
+
+<!-- شاشة الترحيب -->
+<div id="welcome">
+  <p class="w-small">بكل الحب والسعادة</p>
+
+  <div class="mono mono-w"><img class="mono-img" src="monogram.png" alt="أ خ"></div>
+
+  <div class="w-bottom">
+    <h1>أنتم مدعوون لحفل خطوبتنا</h1>
+    <button id="openBtn">افتح الدعوة</button>
+  </div>
+</div>
+
+<!-- الدعوة -->
+<div id="invite">
+  <div class="card">
+    <p class="line1">يسرنا دعوتكم لحضور حفل<br>خطوبتنا</p>
+
+    <div class="mono"><img class="mono-img" src="monogram.png" alt="أ خ"></div>
+
+    <p class="names">أسماء <span class="sep">|</span> خالد</p>
+
+    <p class="line2">بحضوركم تكتمل فرحتنا</p>
+    <p class="date">2027 | 1 | 1</p>
+    <p class="details">الساعة 7:00 مساءً<br>منزل والد العروسة</p>
+
+    <div id="countdown">
+      <div><span id="days">0</span><small>يوم</small></div>
+      <div><span id="hours">0</span><small>ساعة</small></div>
+      <div><span id="minutes">0</span><small>دقيقة</small></div>
+    </div>
+
+    <!-- وردة مرسومة بخطوط رفيعة -->
+    <svg class="flower" viewBox="0 0 120 170" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+      <path d="M60 168 C58 135 62 108 60 82"/>
+      <path d="M60 82 C46 78 38 64 41 46 C49 54 54 54 60 44 C66 54 71 54 79 46 C82 64 74 78 60 82 Z"/>
+      <path d="M60 80 C57 68 57 58 60 48"/>
+      <path d="M60 124 C45 120 36 108 36 95 C50 100 58 110 60 124"/>
+      <path d="M60 140 C74 137 82 127 84 114 C71 118 62 128 60 140"/>
+    </svg>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

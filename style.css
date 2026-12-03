@@ -1,0 +1,119 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Amiri', Tahoma, serif;
+  color: #f5f1e4;
+  text-align: center;
+  background: #3f4130;
+}
+
+/* صورة العروسين خلفية لكل الموقع */
+.bg {
+  position: fixed;
+  inset: 0;
+  background: url('couple.jpg') center / cover no-repeat;
+  z-index: -2;
+}
+
+/* ===== شاشة الترحيب ===== */
+#welcome {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8vh 26px 10vh;
+  background: linear-gradient(
+    to bottom,
+    rgba(32, 34, 22, 0.52) 0%,
+    rgba(32, 34, 22, 0.12) 34%,
+    rgba(32, 34, 22, 0.12) 62%,
+    rgba(32, 34, 22, 0.62) 100%
+  );
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.65);
+}
+
+.w-small { letter-spacing: 1px; font-size: 18px; margin: 0; }
+#welcome h1 { font-size: 26px; font-weight: normal; margin: 0 0 2px; }
+
+.w-bottom { margin-top: auto; display: flex; flex-direction: column; align-items: center; }
+
+button {
+  background: rgba(245, 241, 228, 0.94);
+  color: #4a4c35;
+  border: none;
+  padding: 12px 38px;
+  border-radius: 30px;
+  font-size: 18px;
+  font-family: inherit;
+  cursor: pointer;
+  margin-top: 20px;
+  text-shadow: none;
+}
+button:hover { background: #ffffff; }
+
+/* ===== الشعار: صورة PNG شفافة ===== */
+.mono { margin: 4px 0 10px; }
+.mono-img { display: block; margin: 0 auto; height: 130px; width: auto; }
+.mono-w { margin-top: 4vh; }
+.mono-w .mono-img { height: 200px; filter: drop-shadow(0 2px 8px rgba(0,0,0,.45)); }
+
+/* ===== الدعوة ===== */
+#invite { display: none; }
+#invite.open {
+  display: flex;
+  min-height: 100vh;
+  min-height: 100svh;
+  align-items: center;
+  justify-content: center;
+  padding: 28px 18px;
+}
+
+/* الكارت الزيتي الشفاف */
+.card {
+  position: relative;
+  background: rgba(74, 76, 53, 0.90);
+  border-radius: 26px;
+  max-width: 340px;
+  width: 100%;
+  padding: 30px 26px 44px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+}
+
+.line1 { font-size: 23px; line-height: 1.7; margin: 0; }
+
+.names { font-size: 27px; margin: 6px 0 2px; }
+.sep { color: #d8c98f; }
+
+.line2 { font-size: 19px; margin: 16px 0 2px; }
+.date { font-size: 20px; letter-spacing: 2px; margin: 4px 0; }
+.details { font-size: 17px; line-height: 1.8; margin: 6px 0 0; }
+
+/* العداد */
+#countdown {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 22px;
+  margin-bottom: 30px;
+}
+#countdown div {
+  background: rgba(245, 241, 228, 0.14);
+  border: 1px solid rgba(245, 241, 228, 0.35);
+  border-radius: 14px;
+  padding: 8px 14px;
+  min-width: 56px;
+}
+#countdown span { display: block; font-size: 24px; }
+#countdown small { font-size: 13px; color: #e2dcc8; }
+
+/* الوردة في الركن الشمال تحت */
+.flower {
+  position: absolute;
+  left: 14px;
+  bottom: 4px;
+  width: 52px;
+  color: rgba(232, 226, 210, 0.85);
+}
